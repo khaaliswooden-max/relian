@@ -3,7 +3,7 @@
 **Status: PRE-MVP RESEARCH PROTOTYPE. Not production. No completed migrations. No customers.**
 
 Relian is an in-development platform for AI-assisted, verifiable migration of
-legacy code (initial path: COBOL → Java). It is developed by Zuup Innovation
+legacy code (initial path: COBOL → Java). It was developed by Zuup Innovation
 Lab / Visionblox LLC.
 
 ## Architecture and build state
@@ -107,4 +107,4 @@ representation.
 
 ## Contact
 
-khaalis.wooden@visionblox.com
+Open an issue in this repository.
