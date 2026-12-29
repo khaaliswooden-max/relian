@@ -1151,7 +1151,9 @@ jobs:
     # caught first) or the harness changed, and both are re-version events:
     # v0.2, new seal, new tag. Never a silent edit to the answer key.
     name: discovery oracle is byte-identical to a fresh regeneration
-    runs-on: ubuntu-latest
+    # Pinned: ubuntu-latest moved to 26.04, whose gnucobol is 3.2.0. The oracle
+    # was measured and signed on 3.1.2.0, which 24.04 installs.
+    runs-on: ubuntu-24.04
     timeout-minutes: 15
 
     env:
@@ -1390,7 +1392,9 @@ jobs:
 
   pytest:
     name: pytest (CPython 3.12, GnuCOBOL + JDK)
-    runs-on: ubuntu-latest
+    # Pinned: ubuntu-latest moved to 26.04, whose gnucobol is 3.2.0. The oracle
+    # was measured and signed on 3.1.2.0, which 24.04 installs.
+    runs-on: ubuntu-24.04
     timeout-minutes: 30
 
     env:
