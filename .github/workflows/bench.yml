@@ -44,7 +44,9 @@ on:
 
 jobs:
   bench:
-    runs-on: ubuntu-latest
+    # Pinned: ubuntu-latest moved to 26.04, whose gnucobol is 3.2.0. The oracle
+    # was measured and signed on 3.1.2.0, which 24.04 installs.
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - name: Toolchain
